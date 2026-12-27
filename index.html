@@ -7,8 +7,8 @@
 <meta name="description" content="Barbearia Barbarella em Curitiba - PR: corte, barba e atendimento premium. Agende pelo WhatsApp.">
 <style>
   :root{
-    --cor-primaria: #c9a227;
-    --cor-secundaria: #8a6d1f;
+    --cor-primaria: #1a1a1a;
+    --cor-secundaria: #c9a227;
     --fundo: #0d0d0d;
     --fundo-card: #171717;
     --texto: #f5f0e6;
@@ -68,7 +68,12 @@
     section{padding:56px 0}
   }
 </style>
-</head>
+<style>
+:root{--fundo:#faf7f2;--fundo-card:#ffffff;--texto:#1a1a1a;--texto-suave:#666666}
+header{background:rgba(255,255,255,.95);border-bottom:1px solid #e8e0d0}
+.hero{background:linear-gradient(135deg,#fff8ec,#f3e9d2)}
+.card{border-radius:14px}
+</style></head>
 <body>
 
 <header>
@@ -87,6 +92,7 @@
 <section class="hero" id="inicio">
   <div class="container">
     <span class="hero-badge">Barbearia Premium · Curitiba - PR</span>
+    
     <h1>Estilo que<br><span>impressiona.</span></h1>
     <p>Barbearia Barbarella — corte, barba e acabamento impecável em Curitiba - PR. Agende pelo WhatsApp e garanta seu horário sem espera.</p>
     <div class="hero-actions">
@@ -102,11 +108,6 @@
     <p class="section-sub reveal">Preços transparentes, sem surpresa na hora de pagar.</p>
     <div class="servicos-grid">
             <article class="card reveal">
-        <h3>Corte masculino</h3>
-        <p>Corte na tesoura ou máquina, com acabamento premium.</p>
-        <p class="preco">R$ 40</p>
-      </article>
-      <article class="card reveal">
         <h3>Corte + barba</h3>
         <p>O combo completo: corte, barba desenhada e toalha quente.</p>
         <p class="preco">R$ 70</p>
@@ -120,6 +121,11 @@
         <h3>Pigmentação</h3>
         <p>Pigmentação para um visual mais cheio e definido.</p>
         <p class="preco">R$ 50</p>
+      </article>
+      <article class="card reveal">
+        <h3>Corte degradê</h3>
+        <p>Degradê limpo e preciso, do fade baixo ao alto.</p>
+        <p class="preco">R$ 45</p>
       </article>
     </div>
   </div>
@@ -145,6 +151,7 @@
       <h2>Mais que um corte,<br>uma experiência</h2>
       <p>Na Barbearia Barbarella, cada cliente é atendido com tempo, conversa e atenção aos detalhes. Produtos de qualidade, ambiente confortável e o acabamento que você só encontra em barbearia de verdade.</p>
       <p>Estamos em Curitiba - PR e atendemos com hora marcada — você não espera, chega e é atendido.</p>
+      <p style="font-family:Arial,sans-serif;color:var(--texto-suave)">📍 Cabral / Xaxim</p>
       <a class="btn" href="https://wa.me/5541997613230?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia Barbarella." target="_blank" rel="noopener">Falar no WhatsApp</a>
     </div>
   </div>
@@ -178,6 +185,7 @@
 <footer>
   <div class="container">
     <p><strong style="color:var(--cor-primaria)">Barbearia Barbarella</strong> · Curitiba - PR · (41) 997613230</p>
+    
     <p style="margin-top:6px">© 2026 Barbearia Barbarella. Todos os direitos reservados.</p>
   </div>
 </footer>
